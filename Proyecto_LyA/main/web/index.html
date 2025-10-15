@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mini IDE Pyra Definitivo</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.30.0/themes/prism-tomorrow.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.14/codemirror.min.css">
+<style>
+  body { 
+    font-family: Arial; 
+    padding: 20px; 
+    background: #282c34; 
+    color: #f8f8f2; 
+  }
+  textarea { 
+  height: 300px;
+  font-size: 14px;
+  line-height: 1.2;
+  padding: 5px;
+  resize: vertical;
+  }
+  pre { 
+    background: #1e1e1e; 
+    color: #f8f8f2; 
+    padding: 10px; 
+    min-height: 150px; 
+    overflow-y: auto; 
+  }
+  button { 
+    padding: 10px 20px; 
+    font-size: 16px; 
+    margin: 5px 0; 
+    cursor: pointer; 
+  }
+  #history { 
+    background: #1e1e1e; 
+    padding: 10px; 
+    max-height: 200px; 
+    overflow-y: auto; 
+  }
+  .CodeMirror {
+    height: 300px !important; /* controla el alto total del editor */
+    font-size: 14px;          /* tamaño de letra más compacto */
+    line-height: 1.2;         /* reduce la altura de cada línea */
+    padding: 5px;
+  }
+</style>
+</head>
+<body>
+<h1>Mini IDE Pyra Definitivo</h1>
+<textarea id="code" placeholder="Escribe tu código aquí...">var x = 5; print(x + 10);</textarea>
+<br>
+<button id="runBtn">Ejecutar</button>
+<button id="clearBtn">Limpiar salida</button>
+<h2>Salida:</h2>
+<pre id="output"></pre>
+<h2>Historial:</h2>
+<div id="history"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.30.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.14/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.14/mode/python/python.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
